@@ -10,6 +10,7 @@ Just run `gitignore-gen`. It scans your folder, detects if you are using Node, P
 
 ## Quick Start (No Install Required)
 Run this inside any messy folder to instantly clean it up:
+    
     go run github.com/kelly-leon/gitignore-gen@latest --force
 
 ## Install
