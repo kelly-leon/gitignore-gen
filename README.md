@@ -8,8 +8,13 @@ Tired of copying and pasting boilerplate?
 
 Just run `gitignore-gen`. It scans your folder, detects if you are using Node, Python, Go, or Rust, and generates a beautiful, combined `.gitignore` file with OS and IDE ignores included.
 
+## Quick Start (No Install Required)
+Run this inside any messy folder to instantly clean it up:
+    go run github.com/kelly-leon/gitignore-gen@latest --force
+
 ## Install
     go install github.com/kelly-leon/gitignore-gen@latest
+
 
 ## Usage
     gitignore-gen           # Generates .gitignore
